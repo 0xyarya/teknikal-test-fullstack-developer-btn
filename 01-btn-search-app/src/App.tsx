@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
 
 const products = [
-  { name: "Laptop", price: 1200 },
-  { name: "Smartphone", price: 800 },
-  { name: "Tablet", price: 600 },
+  { name: "Laptop", price: 1200000 },
+  { name: "Smartphone", price: 800000 },
+  { name: "Tablet", price: 600000 },
 ];
 
 function App() {
@@ -57,7 +57,7 @@ function App() {
               <tr key={index}>
                 <td className="product-name">{product.name}</td>
                 <td className="price-column">
-                  ${product.price.toLocaleString()}
+                  {product.price.toLocaleString('id-ID', { style: 'currency', currency: 'IDR' })}
                 </td>
               </tr>
             ))}
