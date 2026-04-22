@@ -1,0 +1,9 @@
+<nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+
+	<ul class="navbar-nav">
+		<div>
+			Crud Produk dengan CodeIgniter 3
+		</div>
+	</ul>
+
+</nav>
